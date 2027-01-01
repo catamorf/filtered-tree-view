@@ -1,0 +1,15 @@
+views:
+  - type: filtered-tree-view
+    name: Parent
+    filters:
+      and:
+        - this.Type == "Task"
+        - Type == "Task"
+        - '!Progress.containsAny("Done", "Dropped")'
+    treeField: note.Parent
+    order:
+      - file.name
+      - Progress
+    sort:
+      - property: file.mtime
+        direction: DESC

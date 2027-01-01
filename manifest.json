@@ -1,0 +1,10 @@
+{
+  "id": "filtered-tree-view",
+  "name": "Filtered Tree View and Property Picker",
+  "version": "0.8.0",
+  "minAppVersion": "1.13.0",
+  "description": "View any base as a tree with a filter on every column, edit properties in place, and pick their values from your own lists.",
+  "author": "catamorf",
+  "authorUrl": "https://github.com/catamorf",
+  "isDesktopOnly": false
+}

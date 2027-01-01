@@ -1,0 +1,21 @@
+{
+  "base": "Rules.base",
+  "tree": { "fontFamily": "", "fontSize": "" },
+  "sets": [
+    {
+      "id": "progress",
+      "name": "Progress",
+      "targetField": "Progress",
+      "multiple": false,
+      "values": ["Draft", "Planned", "Active", "Paused", "Done"]
+    },
+    {
+      "id": "book-status",
+      "name": "Book status",
+      "targetField": "Status",
+      "multiple": false,
+      "values": ["To read", "Reading", "Finished"],
+      "when": "Type == \"Book\""
+    }
+  ]
+}
